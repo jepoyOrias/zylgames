@@ -3,87 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zyl Games: play free in your browser</title>
-<meta name="description" content="Free games you play in your browser. Battle spiders on a bamboo stick in Gagambuild, or survive the night in The Unseen.">
-<meta name="theme-color" content="#ffcf1f">
+<title>Zyl Games | Free browser games</title>
+<meta name="description" content="Zyl Games makes free games you play in your browser. Battle spiders in Gagambuild, or survive the night in The Unseen.">
+<meta name="theme-color" content="#0a0c10">
+<link rel="canonical" href="https://zylgames.fun/">
 <meta property="og:title" content="Zyl Games">
 <meta property="og:description" content="Free games you play in your browser: Gagambuild and The Unseen.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zylgames.fun/">
-<meta property="og:image" content="https://zylgames.fun/media/share.jpg">
+<meta property="og:image" content="https://zylgames.fun/media/share-2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/sofiax.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="media/hero-gagambuild.jpg?v=2">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#games">Skip to the games</a>
 
-<header class="z" aria-label="Zyl Games">
-  <div class="half day">
-    <video muted loop playsinline preload="auto" poster="media/hero-gagambuild.jpg" aria-hidden="true" tabindex="-1"><source src="media/hero-gagambuild.mp4" type="video/mp4"></video>
-  </div>
-  <div class="half night">
-    <video muted loop playsinline preload="auto" poster="media/hero-the-unseen.jpg" aria-hidden="true" tabindex="-1"><source src="media/hero-the-unseen.mp4" type="video/mp4"></video>
-  </div>
-
-  <div class="stroke" aria-hidden="true"></div>
-
-  <div class="bar top">
-    <h1>Zyl Games</h1>
-    <nav aria-label="Games">
-      <a href="#gagambuild">Gagambuild</a>
-      <a href="#the-unseen">The Unseen</a>
-    </nav>
-  </div>
-
-  <div class="pick day-pick">
-    <p class="name gagambuild-type">Gagambuild</p>
-    <a class="go" href="https://gagambuild.zylgames.fun/">Play <span class="hidden">Gagambuild</span></a>
-  </div>
-  <div class="pick night-pick">
-    <p class="name unseen-type">The Unseen</p>
-    <a class="go" href="https://unseen.zylgames.fun/">Play <span class="hidden">The Unseen</span></a>
-  </div>
-
-  <div class="bar bottom">
-    <p>Free games. No download, no account.</p>
-    <button type="button" id="motion">Pause video</button>
-  </div>
+<header class="top">
+  <a class="brand" href="#start" aria-label="Zyl Games, top of the page">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 5h32v8L18 27h18v8H4v-8l18-14H4z"/></svg>
+    <span>Zyl Games</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#games">Games</a>
+    <a href="#gagambuild">Gagambuild</a>
+    <a href="#the-unseen">The Unseen</a>
+  </nav>
 </header>
 
-<main id="games">
-  <section class="game gagambuild" id="gagambuild" aria-labelledby="gagambuild-name">
-    <img class="scene" src="media/gagambuild.jpg" width="1920" height="1080" loading="lazy" alt="A red and black spider and a pale furry one face off on a branch.">
-    <div class="words">
-      <h2 id="gagambuild-name" class="gagambuild-type">Gagambuild</h2>
-      <p class="line">Filipino spider battles on a bamboo stick.</p>
-      <p>Two spiders, one stick. Bite, guard, dodge and web until your rival falls. Raise your spider through the story, fill the SpiderDex, or duel a friend on the same screen.</p>
+<section class="hero" id="start" aria-labelledby="studio">
+  <h1 class="hidden" id="studio">Zyl Games: free games you play in your browser</h1>
+
+  <div class="slide on" id="slide-gagambuild" role="group" aria-label="Gagambuild">
+    <video muted playsinline preload="auto" poster="media/hero-gagambuild.jpg?v=2" aria-hidden="true" tabindex="-1" src="media/hero-gagambuild.mp4?v=2"></video>
+    <div class="pitch">
+      <p class="logo gagambuild-logo">Gagambuild</p>
+      <p class="lead">Filipino spider battles on a bamboo stick.</p>
       <div class="actions">
-        <a class="go" href="https://gagambuild.zylgames.fun/">Play Gagambuild</a>
-        <button class="watch" type="button" data-trailer="media/gagambuild-trailer.mp4" data-poster="media/gagambuild-poster.jpg" data-name="Gagambuild trailer">Watch trailer</button>
+        <a class="button" href="https://gagambuild.zylgames.fun/">Play free <span class="hidden">Gagambuild</span></a>
+        <button class="button quiet" type="button" data-trailer="gagambuild">Watch trailer</button>
       </div>
-      <p class="needs">Plays on computers and phones.</p>
     </div>
+  </div>
+
+  <div class="slide" id="slide-the-unseen" role="group" aria-label="The Unseen">
+    <video muted playsinline preload="none" poster="media/hero-the-unseen.jpg?v=2" aria-hidden="true" tabindex="-1" src="media/hero-the-unseen.mp4?v=2"></video>
+    <div class="pitch">
+      <p class="logo unseen-logo">The Unseen</p>
+      <p class="lead">A horror game that remembers where you hide.</p>
+      <div class="actions">
+        <a class="button" href="https://unseen.zylgames.fun/">Play free <span class="hidden">The Unseen</span></a>
+        <button class="button quiet" type="button" data-trailer="the-unseen">Watch trailer</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="picker" role="group" aria-label="Choose a game to show">
+    <button type="button" data-slide="0" aria-pressed="true"><img src="media/gagambuild-thumb.jpg" width="320" height="180" alt=""><span>Gagambuild</span><i></i></button>
+    <button type="button" data-slide="1" aria-pressed="false"><img src="media/the-unseen-thumb.jpg" width="320" height="180" alt=""><span>The Unseen</span><i></i></button>
+    <button type="button" id="motion" aria-label="Pause the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/><path class="play" d="M8 5l11 7-11 7z"/></svg></button>
+  </div>
+</section>
+
+<main>
+  <!-- To add a game: copy one <li>. The row makes room for a third by itself. -->
+  <section class="games" id="games" aria-labelledby="games-title">
+    <h2 id="games-title">Our games</h2>
+    <ul>
+      <li>
+        <a class="poster" href="#gagambuild">
+          <img src="media/card-gagambuild.jpg" width="1080" height="1080" alt="">
+          <span class="logo gagambuild-logo">Gagambuild</span>
+          <span class="line">Two spiders. One stick.</span>
+        </a>
+        <div class="foot">
+          <p>Computers and phones</p>
+          <a class="button" href="https://gagambuild.zylgames.fun/">Play free <span class="hidden">Gagambuild</span></a>
+        </div>
+      </li>
+      <li>
+        <a class="poster" href="#the-unseen">
+          <img src="media/card-the-unseen.jpg" width="1080" height="1080" alt="">
+          <span class="logo unseen-logo">The Unseen</span>
+          <span class="line">Never hide in the same place twice.</span>
+        </a>
+        <div class="foot">
+          <p class="unseen-platforms">Computers, with keyboard and mouse</p>
+          <a class="button" href="https://unseen.zylgames.fun/">Play free <span class="hidden">The Unseen</span></a>
+        </div>
+      </li>
+    </ul>
   </section>
 
-  <section class="game unseen" id="the-unseen" aria-labelledby="unseen-name">
-    <img class="scene" src="media/the-unseen.jpg" width="1920" height="1080" loading="lazy" alt="A tall black figure walks ahead down a dark hallway, towards a ladder and a warm light.">
-    <div class="words">
-      <h2 id="unseen-name" class="unseen-type">The Unseen</h2>
-      <p class="line">It remembers where you hide.</p>
-      <p>Your father told you not to come. You came anyway, and the door locked behind you. Something in his house studies how you move, and the trick that saved you once may not work again. The story changes each time you play, with six endings to find.</p>
-      <div class="actions">
-        <a class="go" href="https://unseen.zylgames.fun/">Play The Unseen</a>
-        <button class="watch" type="button" data-trailer="media/the-unseen-trailer.mp4" data-poster="media/the-unseen-poster.jpg" data-name="The Unseen trailer">Watch trailer</button>
-      </div>
-      <p class="needs">Horror, with loud screams, flashing lights and jump scares. The trailer has them too. You need a computer with a keyboard and mouse.</p>
+  <section class="game" id="gagambuild" aria-labelledby="gagambuild-name">
+    <div class="intro">
+      <h2 id="gagambuild-name" class="logo gagambuild-logo">Gagambuild</h2>
+      <p>Bite, guard, dodge and web until your rival falls. Raise your spider through the story, fill the SpiderDex, and take on tournaments, survival runs and bosses. When a friend is over, duel on the same screen.</p>
+      <a class="button" href="https://gagambuild.zylgames.fun/">Play Gagambuild</a>
     </div>
+    <button class="film" type="button" data-trailer="gagambuild" aria-label="Watch the Gagambuild trailer">
+      <img src="media/gagambuild.jpg?v=2" width="1920" height="1080" alt="">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>Watch trailer</span>
+    </button>
+    <div class="shots">
+      <img src="media/shot-g1.jpg" width="1280" height="720" alt="A duel: a red spider and a black widow face each other on a bamboo stick, with health bars above and skills below.">
+      <img src="media/shot-g2.jpg" width="1280" height="720" alt="The skill library, with the skills of a spider called Talon.">
+      <img src="media/shot-g3.jpg" width="1280" height="720" alt="A red spider and a much larger blue one wrestle on a branch.">
+    </div>
+    <dl>
+      <div><dt>Genre</dt><dd>Spider battler</dd></div>
+      <div><dt>Players</dt><dd>1, or 2 on one screen</dd></div>
+      <div><dt>Plays on</dt><dd>Computers and phones</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+    </dl>
+  </section>
+
+  <section class="game" id="the-unseen" aria-labelledby="unseen-name">
+    <div class="intro">
+      <h2 id="unseen-name" class="logo unseen-logo">The Unseen</h2>
+      <p>Your father told you not to come. You came anyway, and the door locked behind you. Something in his house studies how you move, and the trick that saved you once may not work again. The story changes each time you play, with six endings to find.</p>
+      <a class="button" href="https://unseen.zylgames.fun/">Play The Unseen</a>
+    </div>
+    <button class="film" type="button" data-trailer="the-unseen" aria-label="Watch The Unseen trailer">
+      <img src="media/the-unseen.jpg?v=2" width="1920" height="1080" alt="">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>Watch trailer</span>
+    </button>
+    <div class="shots">
+      <img src="media/shot-u1.jpg" width="1280" height="720" alt="A front door left open on a snowy night, with a pair of shoes beside it.">
+      <img src="media/shot-u2.jpg" width="1280" height="720" alt="A flashlight shows a tall black figure at the end of a hallway.">
+      <img src="media/shot-u3.jpg" width="1280" height="720" alt="The entrance hall, lit by one lantern.">
+    </div>
+    <dl>
+      <div><dt>Genre</dt><dd>First-person horror</dd></div>
+      <div><dt>Players</dt><dd>1</dd></div>
+      <div><dt>Plays on</dt><dd class="unseen-platforms">Computers, with keyboard and mouse</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+    </dl>
+    <p class="warning">Contains loud screams, flashing lights and jump scares. So does the trailer.</p>
   </section>
 </main>
 
 <footer>
-  <p class="mark">Zyl Games</p>
+  <a class="brand" href="#start" aria-label="Zyl Games, top of the page">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 5h32v8L18 27h18v8H4v-8l18-14H4z"/></svg>
+    <span>Zyl Games</span>
+  </a>
+  <p>Free games for your browser. Nothing to install.</p>
   <ul>
     <li><a href="https://gagambuild.zylgames.fun/">Play Gagambuild</a></li>
     <li><a href="https://unseen.zylgames.fun/">Play The Unseen</a></li>
@@ -91,10 +158,10 @@
 </footer>
 
 <dialog id="player" aria-label="Trailer">
+  <button type="button" id="close" aria-label="Close trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   <video controls playsinline preload="none"></video>
-  <button type="button" id="close">Close trailer</button>
 </dialog>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
